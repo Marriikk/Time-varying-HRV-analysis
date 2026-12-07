@@ -54,8 +54,11 @@ The example script plots the RR intervals and selected HRV measures.
 The code is based on the research methods cited in the source code.
 
 ## Limitations
+ 
+Users should assess whether the preprocessing choices and parameter values 
+are appropriate for their data and research question. 
+The example settings may not be suitable for every dataset.
 
-This code is provided for research use. Users should assess whether the
-preprocessing choices and parameter values are appropriate for their
-data and research question. The example settings may not be suitable
-for every dataset.
+## License
+
+See `LICENSE` for the terms applying to the code. 

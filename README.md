@@ -57,9 +57,9 @@ The example settings may not be suitable for every dataset.
 
 ## References for methods
 
-Tarvainen MP, Ranta-aho PO, Karjalainen PA. An advanced detrending method with application to HRV analysis. IEEE Trans Biomed Eng. 2002; 49 (2): 172-175. doi:10.1109/10.979357
-Rissanen J. A Universal Prior for Integers and Estimation by Minimum Description Length. Ann Stat. 1983; 11 (2): 416-431. doi:10.1214/aos/1176346150
-Tarvainen MP, Georgiadis SD, Ranta-aho PO, Karjalainen PA. Time-varying analysis of heart rate variability signals with a Kalman smoother algorithm. Physiol Meas. 2006; 27 (3): 225-239. doi:10.1088/0967-3334/27/3/002
+- Tarvainen MP, Ranta-aho PO, Karjalainen PA. An advanced detrending method with application to HRV analysis. IEEE Trans Biomed Eng. 2002; 49 (2): 172-175. doi:10.1109/10.979357
+- Rissanen J. A Universal Prior for Integers and Estimation by Minimum Description Length. Ann Stat. 1983; 11 (2): 416-431. doi:10.1214/aos/1176346150
+- Tarvainen MP, Georgiadis SD, Ranta-aho PO, Karjalainen PA. Time-varying analysis of heart rate variability signals with a Kalman smoother algorithm. Physiol Meas. 2006; 27 (3): 225-239. doi:10.1088/0967-3334/27/3/002
 
 ## License
 

@@ -3,7 +3,7 @@ MATLAB code for time-varying heart rate variability analysis based on the resear
 
 The example script interpolates RR intervals, detrends the signal, and
 uses a Kalman smoothing algorithm to estimate time-varying spectral
-measures. The methods are based on previously published research, which is cited in the source code
+measures. The algorithm is formed based on previously published research, which is cited in the source code
 
 ## Contents
 - `run_example.m` — example analysis and plots
@@ -49,15 +49,17 @@ The function estimates a time-varying power spectral density and returns
 LF power, HF power, the LF/HF ratio, and normalized LF and HF power.
 The example script plots the RR intervals and selected HRV measures.
 
-## Method references
-
-The code is based on the research methods cited in the source code.
-
 ## Limitations
  
 Users should assess whether the preprocessing choices and parameter values 
 are appropriate for their data and research question. 
 The example settings may not be suitable for every dataset.
+
+## References for methods
+
+Tarvainen MP, Ranta-aho PO, Karjalainen PA. An advanced detrending method with application to HRV analysis. IEEE Trans Biomed Eng. 2002; 49 (2): 172-175. doi:10.1109/10.979357
+Rissanen J. A Universal Prior for Integers and Estimation by Minimum Description Length. Ann Stat. 1983; 11 (2): 416-431. doi:10.1214/aos/1176346150
+Tarvainen MP, Georgiadis SD, Ranta-aho PO, Karjalainen PA. Time-varying analysis of heart rate variability signals with a Kalman smoother algorithm. Physiol Meas. 2006; 27 (3): 225-239. doi:10.1088/0967-3334/27/3/002
 
 ## License
 

@@ -3,7 +3,7 @@ MATLAB code for time-varying heart rate variability analysis based on the resear
 
 The example script interpolates RR intervals, detrends the signal, and
 uses a Kalman smoothing algorithm to estimate time-varying spectral
-measures. The algorithm is formed based on previously published research, which is cited in the source code
+measures.
 
 ## Contents
 - `run_example.m` — example analysis and plots

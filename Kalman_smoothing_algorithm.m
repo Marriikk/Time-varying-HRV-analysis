@@ -1,7 +1,7 @@
 function [PSD,F,P_LF,P_HF,LF_HF_ratio,HF_nu,LF_nu] = Kalman_smoothing_algorithm(x,p,UC,gamma,fs,error_treshold)
         % The Kalman smoothing algorithm estimates the time-varying spectrum of
-        % the signal. It is based on the approach described in Tarvainen et al.
-        % (2006), "Time-varying analysis of HRV signal."
+        % the signal. Based on the approach described in Tarvainen et al.
+        % "Time-varying analysis of heart rate variability signals with a Kalman smoother algorithm." Physiol Meas. 2006; 27 (3): 225-239.
         %
         % Inputs:
         % x             Signal (column vector)
@@ -15,8 +15,8 @@ function [PSD,F,P_LF,P_HF,LF_HF_ratio,HF_nu,LF_nu] = Kalman_smoothing_algorithm(
         % Outputs:
         % PSD           Time-varying power spectral density estimate
         % F             Frequency vector
-        % P_LF          LF power of the HRV signal
-        % P_HF          HF power of the HRV signal
+        % P_LF          LF power 
+        % P_HF          HF power
         % LF_HF_ratio   LF-to-HF power ratio
         % HF_nu         Normalized HF power
         % LF_nu         Normalized LF power
